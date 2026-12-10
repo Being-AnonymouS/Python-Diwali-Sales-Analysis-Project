@@ -170,6 +170,18 @@ The findings provide actionable business insights that can help organizations im
 - Business Insight Generation
 - Data-Driven Decision-Making
 
+- ## How to Run the Project
+
+1. Clone or download this repository.
+2. Install the required dependencies:
+
+   pip install -r requirements.txt
+
+3. Launch Jupyter Notebook.
+4. Open `Diwali_Sales_Analysis.ipynb`.
+5. Run all cells to reproduce the analysis.
+
+
 ## Author
 
 **Shivansh Nigam**

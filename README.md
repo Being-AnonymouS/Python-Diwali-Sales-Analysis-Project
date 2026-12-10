@@ -8,6 +8,15 @@ The project involves data cleaning, preprocessing, exploratory data analysis (ED
 
 The primary objective is to identify high-performing customer segments, regional sales patterns, and popular product categories to support data-driven business decisions, targeted marketing, and inventory optimization.
 
+## Project Visualizations
+
+Explore the complete visual analysis, including customer
+demographics, purchasing behaviour, regional sales trends,
+and product category performance.
+
+[View Complete Data Visualizations](./README_visualizations.md)
+
+
 ## Project Objectives
 
 - Clean and preprocess raw sales data to ensure data quality.
